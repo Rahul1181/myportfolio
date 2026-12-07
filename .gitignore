@@ -1,5 +1,7 @@
-# Default ignored files
+# IDE and Editor files
+.idea/
+*.iml
+.DS_Store
 /shelf/
 /workspace.xml
-.idea/
-/.pdf
+*.pdf
